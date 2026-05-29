@@ -1,0 +1,7 @@
+static/uploads/
+static/outputs/
+__pycache__/
+*.pyc
+.env
+*.mp4
+*.avi
